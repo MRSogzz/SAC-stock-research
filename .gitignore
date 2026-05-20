@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# 輸出（本地產生，不納入版控）
+output/
+*.png
+*.json
+
+# 模型與資料
+*.pkl
+*.csv
+.env
